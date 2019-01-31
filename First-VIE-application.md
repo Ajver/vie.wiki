@@ -53,7 +53,7 @@ void MainClass::render(vie::Graphics* g)
 	g->setBackgroundColor(vie::COLOR::BLUE);
 }
 ```
-And in function `int main(int argc, char *argv[])` create instance of MainClass:
+And in function `int main(int argc, char *argv[])` create instance of MainClass (do not realy need to keep this object):
 
 ```c++
 #include "MainClass.h"
@@ -61,7 +61,7 @@ And in function `int main(int argc, char *argv[])` create instance of MainClass:
 	
 int main(int argc, char *args[])
 {
-	new MainClass();
+	MainClass();
 	return 0;
 }
 ```

@@ -1,0 +1,69 @@
+# Setup VIE with VisualStudio 2017
+
+VIE is based on SDL2 and OpenGL libs, so it is necessary to include them. Those are in vie Repository so all need to do is download the repo and copy 'deps' folder into project directory.
+
+Then in VS create new project, and go to project properies, where select 'Configuration Properties' -> 'VC++ Directories'.
+Append `$(SolutionDir)deps/include/` as additional 'Include Directories', and `$(SolutionDir)deps/lib/` as additional 'Library Directories'. 
+
+Next go to 'Linker' -> 'Input' and 'Additional Dependencies'. Edit it and place (the order could be important):
+* vie.lib
+* SDL2.lib
+* SDL2main.lib
+* Opengl32.lib
+* glew32.lib
+
+# Run engine
+Firstry create MainClass, that extends from vie::Engine.
+
+Example:
+
+[MainClass.h]
+
+	#include <vie/Engine.h>
+
+	class MainClass : public vie::Engine
+	{
+	public:
+		MainClass();
+		~MainClass();
+
+		void onCreate() override;
+		void update(float et) override;
+		void render(vie::Graphics* g) override;
+
+	};
+
+[MainClass.cpp]
+
+	#include "MainClass.h"
+
+	MainClass::MainClass()
+	{
+		runEngine("Example Engine Application", 1280, 728);
+	}
+
+	MainClass::~MainClass() {}
+
+	void MainClass::onCreate() {}
+
+	void MainClass::update(float et) {}
+
+	void MainClass::render(vie::Graphics* g) 
+	{
+		g->setBackgroundColor(vie::COLOR::BLUE);
+	}
+
+And in function `int main(int argc, char *argv[])` create instance of MainClass:
+
+	#include "MainClass.h"
+	#include <SDL/SDL.h>
+	
+	int main(int argc, char *args[])
+	{
+		new MainClass();
+		return 0;
+	}
+
+Parameters in `int main()` function are important for SDL, so just add them. Otherwise that could give compilation errors like `unresolved external symbol _SDL_main`.
+
+After first compilation, program should run, but gives error with missing *.dll files. All *.dll are in 'required dlls' folder in repo. Just place them into Debug/Release folder near the *.exe file.

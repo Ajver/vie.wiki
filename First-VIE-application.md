@@ -18,51 +18,53 @@ Firstry create MainClass, that extends from vie::Engine.
 Example:
 
 [MainClass.h]
+```c++
+#include <vie/Engine.h>
 
-	#include <vie/Engine.h>
+class MainClass : public vie::Engine
+{
+public:
+	MainClass();
+	~MainClass();
 
-	class MainClass : public vie::Engine
-	{
-	public:
-		MainClass();
-		~MainClass();
+	void onCreate() override;
+	void update(float et) override;
+	void render(vie::Graphics* g) override;
 
-		void onCreate() override;
-		void update(float et) override;
-		void render(vie::Graphics* g) override;
-
-	};
-
+};
+```
 [MainClass.cpp]
+```c++
+#include "MainClass.h"
 
-	#include "MainClass.h"
+MainClass::MainClass()
+{
+	runEngine("Example Engine Application", 1280, 728);
+}
 
-	MainClass::MainClass()
-	{
-		runEngine("Example Engine Application", 1280, 728);
-	}
+MainClass::~MainClass() {}
 
-	MainClass::~MainClass() {}
+void MainClass::onCreate() {}
 
-	void MainClass::onCreate() {}
+void MainClass::update(float et) {}
 
-	void MainClass::update(float et) {}
-
-	void MainClass::render(vie::Graphics* g) 
-	{
-		g->setBackgroundColor(vie::COLOR::BLUE);
-	}
-
+void MainClass::render(vie::Graphics* g) 
+{
+	g->setBackgroundColor(vie::COLOR::BLUE);
+}
+```
 And in function `int main(int argc, char *argv[])` create instance of MainClass:
 
-	#include "MainClass.h"
-	#include <SDL/SDL.h>
+```c++
+#include "MainClass.h"
+#include <SDL/SDL.h>
 	
-	int main(int argc, char *args[])
-	{
-		new MainClass();
-		return 0;
-	}
+int main(int argc, char *args[])
+{
+	new MainClass();
+	return 0;
+}
+```
 
 Parameters in `int main()` function are important for SDL, so just add them. Otherwise that could give compilation errors like `unresolved external symbol _SDL_main`.
 

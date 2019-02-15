@@ -3,7 +3,7 @@
 VIE is based on SDL2 and OpenGL libs, so it is necessary to include them. Those are in vie Repository so all need to do is download the repo and copy 'deps' folder into project directory.
 
 Then in VS create new project, and go to project properies, where select 'Configuration Properties' -> 'VC++ Directories'.
-Append `$(SolutionDir)deps/include/` as additional 'Include Directories', and `$(SolutionDir)deps/lib/` as additional 'Library Directories'. 
+Append `$(SolutionDir)deps/include/` as additional 'Include Directories', and `$(SolutionDir)deps/lib/v_Debug/` (on Debug mode, and ../v_Release/ on Release mode) as additional 'Library Directories'. 
 
 Next go to 'Linker' -> 'Input' and 'Additional Dependencies'. Edit it and place (the order could be important):
 * vie.lib
@@ -28,9 +28,9 @@ public:
 	MainClass();
 	~MainClass();
 
-	void onCreate() override;
-	void update(float et) override;
-	void render(vie::Graphics* g) override;
+	void onCreate();
+	void update(float et);
+	void render(vie::Graphics* g);
 
 };
 ```

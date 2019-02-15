@@ -11,6 +11,7 @@ Next go to 'Linker' -> 'Input' and 'Additional Dependencies'. Edit it and place 
 * SDL2main.lib
 * Opengl32.lib
 * glew32.lib
+* Box2D.lib
 
 # Run engine
 Firstry create MainClass, that extends from vie::Engine.

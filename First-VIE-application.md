@@ -71,3 +71,9 @@ int main(int argc, char *args[])
 Parameters in `int main()` function are important for SDL, so just add them. Otherwise that could give compilation errors like `unresolved external symbol _SDL_main`.
 
 After first compilation, program should run, but gives error with missing *.dll files. All *.dll are in 'required dlls' folder in repo. Just place them into Debug/Release folder near the *.exe file.
+
+# Read more
+
+To learn more about VIE check next pages:
+
+- [Graphics class](https://github.com/Ajver/vie/wiki/Graphics-class)

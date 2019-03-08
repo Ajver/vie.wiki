@@ -14,6 +14,8 @@ Next go to 'Linker' -> 'Input' and 'Additional Dependencies'. Edit it and place 
 * glew32.lib
 * Box2D.lib
 
+At the end of configurations go tu the 'Linker' -> 'System' and set 'Subsystem' as 'Console' or 'Window'. (If set window subsystem no console will run, only application window - best for release versions).
+
 # Run engine
 Firstry create MainClass, that extends from vie::Engine.
 

@@ -1,6 +1,8 @@
-One od the most often use class in VIE is Graphics. It helps rendering stuff on screen, but not really do this. All it do is keep Layer objects and creating glyphs that will be rendered by layers.
+One of the most often used classes in VIE is Graphics. It helps rendering stuff on screen, but not really do this. All it do is keep Layer objects and creating glyphs that will be rendered by layers.
 
 Anyway it's not really necessary to understand how it works, but how to use it.
+
+**_Note that it's not necessary to create instance of that class. Engine do this automaticly, and that should be the only one Graphics object!_**
 
 # Methods for rendering basic stuff
 

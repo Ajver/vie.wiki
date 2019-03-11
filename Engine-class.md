@@ -82,8 +82,6 @@ render(
 
 Update method is called firstly, then render, wbere all stuff should be prepared to draw on the screen with object of Graphics class (more about how to use it: [Graphics class](https://github.com/Ajver/vie/wiki/Graphics-class)). Engine created that object, and it should be the only one instance of that class in one application. 
 
-***
-
 # Events
 
 Engine catches user inputs, as mouse and key events. If catch something, runs for example: onMouseMove virtual method. 
@@ -104,8 +102,6 @@ Here is list of all events methods that is in Engine (no parameters there. For k
 `onKeyPress` - some key from keyboard goes down. Use `vie::Input::getLastKey()` to know which one.
 
 `onKeyRelease` - some key from keyboard goes up. Use `vie::Input::getLastKey()` to know which one.
-
-***
 
 # Errors and Logs
 

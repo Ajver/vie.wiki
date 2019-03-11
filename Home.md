@@ -5,3 +5,5 @@ Do not know where you are? Try: [What is VIE](https://github.com/Ajver/vie/wiki/
 Want to know more? Try: [Intro to VIE](https://github.com/Ajver/vie/wiki/Intro-to-VIE)
 
 Want to create first VIE project? Try: [First VIE Application](https://github.com/Ajver/vie/wiki/First-VIE-application)
+
+Learn VIE: [Graphics class](https://github.com/Ajver/vie/wiki/Graphics-class)

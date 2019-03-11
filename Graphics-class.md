@@ -93,7 +93,7 @@ draw(
 		glm::vec4 destRect /* (position x, position y, width, height) */,
 		glm::vec4 uvRect /* (position x, position y, u, v) */,
 		GLuint textureID /* ID of GL_TEXTURE */,
-		float depth /* depth of texture (more = on top of other) */,
+		float depth /* depth of texture (greater = on top of other) */,
 		vie::Color filterColor /* optional, default WHITE */
 )
 ```

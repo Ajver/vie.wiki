@@ -46,6 +46,7 @@ Engine automaticly creates insteances of those classes. Them may be used in `onC
 
 - `vie::Graphics * graphics`
 - `vie::Camera2D * mainCamera`
+- `vie::ObjectsManager * objectsManager`
 - `b2World * b_world` - that object will be created after call `createWorld` method
 
 ### createWorld

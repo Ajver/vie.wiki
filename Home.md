@@ -8,4 +8,5 @@ Want to create first VIE project? Try: [First VIE Application](https://github.co
 
 Learn VIE: 
 
+- [Engine class](https://github.com/Ajver/vie/wiki/Engine-class)
 - [Graphics class](https://github.com/Ajver/vie/wiki/Graphics-class)

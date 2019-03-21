@@ -10,7 +10,7 @@ Want to create first VIE project?
 	- [Code::Blocks Linux](https://github.com/Ajver/vie/wiki/Setup-VIE-with-Code::Blocks-on-Linux)
 2. [First VIE Application](https://github.com/Ajver/vie/wiki/First-VIE-application)
 
-Learn VIE: 
+# Learn VIE: 
 
 - [Engine class](https://github.com/Ajver/vie/wiki/Engine-class)
 - [Graphics class](https://github.com/Ajver/vie/wiki/Graphics-class)

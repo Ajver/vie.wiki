@@ -57,6 +57,4 @@ After first compilation, program should run, but gives error with missing *.dll 
 
 # Read more
 
-To learn more about VIE check next pages:
-
-- [Graphics class](https://github.com/Ajver/vie/wiki/Graphics-class)
+To learn more about VIE check list in home page: [List of classes](https://github.com/Ajver/vie/wiki/Home/_edit#learn-vie)
